@@ -1,0 +1,22 @@
+{
+  "repository": "https://github.com/Iscoolie/myassets",
+  "baseUrl": "https://raw.githubusercontent.com/Iscoolie/myassets/main/icons",
+  "icons": [
+    { "name": "Apache Kafka", "slug": "apache-kafka", "file": "apache-kafka.png", "url": "https://raw.githubusercontent.com/Iscoolie/myassets/main/icons/apache-kafka.png" },
+    { "name": "Apache Spark", "slug": "apache-spark", "file": "apache-spark.png", "url": "https://raw.githubusercontent.com/Iscoolie/myassets/main/icons/apache-spark.png" },
+    { "name": "Django", "slug": "django", "file": "django.png", "url": "https://raw.githubusercontent.com/Iscoolie/myassets/main/icons/django.png" },
+    { "name": "Docker", "slug": "docker", "file": "docker.png", "url": "https://raw.githubusercontent.com/Iscoolie/myassets/main/icons/docker.png" },
+    { "name": "FastAPI", "slug": "fastapi", "file": "fastapi.png", "url": "https://raw.githubusercontent.com/Iscoolie/myassets/main/icons/fastapi.png" },
+    { "name": "LangChain", "slug": "langchain", "file": "langchain.png", "url": "https://raw.githubusercontent.com/Iscoolie/myassets/main/icons/langchain.png" },
+    { "name": "MongoDB", "slug": "mongodb", "file": "mongodb.png", "url": "https://raw.githubusercontent.com/Iscoolie/myassets/main/icons/mongodb.png" },
+    { "name": "MySQL", "slug": "mysql", "file": "mysql.png", "url": "https://raw.githubusercontent.com/Iscoolie/myassets/main/icons/mysql.png" },
+    { "name": "Next.js", "slug": "nextjs", "file": "nextjs.png", "url": "https://raw.githubusercontent.com/Iscoolie/myassets/main/icons/nextjs.png" },
+    { "name": "PostgreSQL", "slug": "postgresql", "file": "postgresql.png", "url": "https://raw.githubusercontent.com/Iscoolie/myassets/main/icons/postgresql.png" },
+    { "name": "Qdrant", "slug": "qdrant", "file": "qdrant.png", "url": "https://raw.githubusercontent.com/Iscoolie/myassets/main/icons/qdrant.png" },
+    { "name": "React", "slug": "react", "file": "react.png", "url": "https://raw.githubusercontent.com/Iscoolie/myassets/main/icons/react.png" },
+    { "name": "Redis", "slug": "redis", "file": "redis.png", "url": "https://raw.githubusercontent.com/Iscoolie/myassets/main/icons/redis.png" },
+    { "name": "REST API", "slug": "rest-api", "file": "rest-api.png", "url": "https://raw.githubusercontent.com/Iscoolie/myassets/main/icons/rest-api.png" },
+    { "name": "Spring Boot", "slug": "spring-boot", "file": "spring-boot.png", "url": "https://raw.githubusercontent.com/Iscoolie/myassets/main/icons/spring-boot.png" },
+    { "name": "Terraform", "slug": "terraform", "file": "terraform.png", "url": "https://raw.githubusercontent.com/Iscoolie/myassets/main/icons/terraform.png" }
+  ]
+}
